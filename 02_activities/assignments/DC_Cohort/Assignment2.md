@@ -54,7 +54,8 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 **HINT:** search type 1 vs type 2 slowly changing dimensions. 
 
 ```
-Your answer...
+Type 1 - Changes are overwritten. Only the current address is kept in the database.
+Type 2 - All addresses (new and old) are kept in the database. Typically, there will be a date column to indicate when the change happened. Then you can query the database as it appeared at a given time. 
 ```
 
 ***
@@ -183,5 +184,12 @@ Consider, for example, concepts of labour, bias, LLM proliferation, moderating c
 
 
 ```
-Your thoughts...
+A famous saying in data analysis is “garbage in, garbage out”. No where is that more true than in AI. AI models are big prediction machines. Given a “training” dataset, the AI recognizes patterns and then reproduces them (basically a massive logistic regression). Large language models can predict the next most likely word. Image generators predict the most likely groupings of pixels. Crucially, this is all based on the training data.  This raises questions: Where does this data come from anyway? What if the data is bad? Is using this data even legal?
+The data comes from all our interactions in the digital world. For example, early LLMs were trained on over 500,000 Enron emails that fell into public hands after Enron bankrupted. Today, the LLMs are trained on ‘the corpus of the internet’. In other words, anything and everything that the developers could get their hands on: Wikipedia, digitized books, tweets, patents, and so much more. There are many unaddressed concerns here. I will highlight two: (1) our existing data contains all the societal biases of the real world, (2) the creators of this content could not have anticipated this use of their product.
+What if the data is bad? It is. The Enron emails were an early example of this. LLMs were getting trained on the correspondence of 150 Enron employees: mostly male, white, middle-aged, white-collar Texans. Even if they are not intentionally biased, the AI will at the end “sound” like an Enron employee of the late 1990s. As another example, AI trained on bank records or employee data will pick up the same institutional biases that exist when the data is being collected. More generally, all content contains the biases of the people creating it. 
+This is a problem because AI is then used to make consequential decisions. Banks use AI to approve or deny loans. HR uses AI to screen job applications. In each case, the AI repeats the discriminatory patterns it ‘learned’ in its training data. Groups that have been discriminated against – people of color, women, LGBTQ community and others – are getting screened out by AI based on its “faulty” training data.
+Another question surrounds the use of this data for commercial purposes. One of the largest tech booms and hundreds of billions of dollars in equity is made from scraping the internet for free. Just because something is accessible, does not mean that all uses of it are permissible (another good example of this principle is open-source software). As a result, US newspapers are suing OpenAI for copyright infringement. The outcome of these court cases will be historic. But what of the millions of individuals posting on twitter pre-chatGPT? They had no knowledge that AI would even be possible. How could they have consented to this use of their content? From your writer’s perspective, an economist, this represents a market failure. There is a real economic case for compensating the public for the use of their content.
+
+I have presented two critical issues with AI: the reinforcement of social biases and the uncharted legal territory of copyright infringement. It may seem that I am painting this new, impressive technology as the ‘The Big, Bad AI’. The mathematical modeling we call AI is not inherently good or bad. It has simply exposed our own societal biases and is testing the boundaries of our legal and ethical codes. How we deal with issues of reinforcing biases, enforcing copyright laws and other emerging challenges is an ongoing debate.
+
 ```
